@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e250-synth-checkpoints-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e250-synth-checkpoints-2026-11-25/",
+   "decision_id": "fd_259cd3cac18145a1b958d2e8",
+   "ip_flagged": 0,
+   "merkle_root": "47d013f60d4c4e6f37553013c3017607504fbdf5d6d625e56554e76e1c18ac15",
+   "seal_label": "OMEGA-000000198",
+   "seal_number": 198,
+   "sealed_at": "2026-11-25T10:45:08Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e250_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e250.verify.v1\", \"checks\": 28, \"passed\": 28, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\"}"
+  }
+ }
+}
